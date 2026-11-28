@@ -314,12 +314,10 @@ export function Footer() {
               </a>
             ))}
           </div>
-          {company.emails.map((email, index) => (
-            <a href={`mailto:${email}`} key={email}>
-              {index === 0 && <Mail size={15} />}
-              {email}
-            </a>
-          ))}
+          <a href={`mailto:${company.contactEmail}`}>
+            <Mail size={15} />
+            {company.contactEmail}
+          </a>
           <Link to="/contact">
             View office details <ArrowUpRight size={14} />
           </Link>
@@ -335,7 +333,6 @@ export function Footer() {
           <a href="tel:+2659967236711">+265 9967236711</a> /{" "}
           <a href="tel:+265885362150">+265 885362150</a>)
           <br />
-          <a href="mailto:georgetaumbe@gmail.com">georgetaumbe@gmail.com</a>
         </span>
         <div>
           <Link to="/privacy">Privacy Policy</Link>

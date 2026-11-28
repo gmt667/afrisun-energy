@@ -93,12 +93,9 @@ export default function Contact() {
               <Mail />
               <div>
                 <h3>Email us</h3>
-                {company.emails.map((email, index) => (
-                  <span key={email}>
-                    {index > 0 && <br />}
-                    <a href={`mailto:${email}`}>{email}</a>
-                  </span>
-                ))}
+                <a href={`mailto:${company.contactEmail}`}>
+                  {company.contactEmail}
+                </a>
               </div>
             </div>
             <div className="contact-detail">
