@@ -62,10 +62,17 @@ test("contact and newsletter forms prepare email drafts", async ({ page }) => {
   ).toBeEnabled();
   await expect(
     page.locator('.contact-detail a[href^="mailto:"]'),
-  ).toHaveCount(5);
+  ).toHaveCount(1);
   await expect(
-    page.getByText("This static site prepares a message in your email app."),
-  ).toBeVisible();
+    page.locator('.contact-detail a[href^="mailto:"]'),
+  ).toHaveAttribute("href", "mailto:admin@afrisunenergy.co.za");
+  await expect(
+    page.locator(".footer-contact a[href^='mailto:']"),
+  ).toHaveCount(1);
+  await expect(
+    page.locator(".footer-contact a[href^='mailto:']"),
+  ).toHaveAttribute("href", "mailto:admin@afrisunenergy.co.za");
+  await expect(page.locator(".enquiry-form .form-info")).toHaveCount(0);
   await expect(
     page.locator(".newsletter-section button[type=submit]"),
   ).toHaveText(/Prepare Email/);
