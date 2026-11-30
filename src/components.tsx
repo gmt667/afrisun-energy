@@ -329,9 +329,7 @@ export function Footer() {
           <br />
           Registration Number: {company.registration}
           <br />
-          Developed by George M. Taumbe (
-          <a href="tel:+2659967236711">+265 9967236711</a> /{" "}
-          <a href="tel:+265885362150">+265 885362150</a>)
+          Developed by George M. Taumbe
           <br />
         </span>
         <div>
