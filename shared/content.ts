@@ -13,8 +13,6 @@ export const company = {
   phone: "+27 63 508 6630",
   whatsappNumbers: [
     "+27 63 508 6630",
-    "+265 993 86 95 53",
-    "+265 882 27 22 97",
   ],
   address: "1 Lawnmarket Road, Morningside Villas, Sandton, 2196, South Africa",
   registration: "2026/231724/07",
