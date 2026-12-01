@@ -10,9 +10,9 @@ export const company = {
     "bester@afrisunenergy.co.za",
     "admin@afrisunenergy.co.za",
   ],
-  phone: "+27 63 508 6630",
+  phone: "+27 63 328 9460",
   whatsappNumbers: [
-    "+27 63 508 6630",
+    "+27 63 328 9460",
   ],
   address: "1 Lawnmarket Road, Morningside Villas, Sandton, 2196, South Africa",
   registration: "2026/231724/07",
@@ -20,7 +20,7 @@ export const company = {
 export const socialLinks = [
   {
     name: "WhatsApp",
-    url: "https://wa.me/27635086630",
+    url: "https://wa.me/27633289460",
     icon: "whatsapp.svg",
     label: "Chat with Afrisun Energy on WhatsApp",
   },

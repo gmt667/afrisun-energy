@@ -63,7 +63,7 @@ describe("enquiry validation", () => {
     name: "Test Person",
     organisation: "Test organisation",
     email: "test@example.com",
-    phone: "+27 63 548 3486",
+    phone: "+27 63 328 9460",
     category: "Retailer",
     message: "Please discuss sourcing requirements.",
     consent: true,

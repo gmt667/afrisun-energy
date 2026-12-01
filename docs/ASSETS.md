@@ -4,7 +4,7 @@
 
 Social marks are self-hosted in `public/images/social/` without recolouring. Facebook uses the primary blue PNG from Meta's official logo pack; WhatsApp uses the green SVG from whatsapp.com. Instagram and TikTok use their official website app/favicons. X uses the white SVG from its official brand toolkit on a black background. LinkedIn uses `LI-In-Bug.png` from its official downloads pack. Sources: https://www.meta.com/brand/resources/facebook/logo/ , https://www.whatsapp.com/ , https://www.instagram.com/ , https://www.tiktok.com/ , https://about.x.com/en/who-we-are/brand-toolkit , https://brand.linkedin.com/downloads . Marks remain the property of their respective owners and identify outbound links only.
 
-The LinkedIn destination is explicitly a company search because an official Afrisun Energy page could not be verified. Replace it with the confirmed page when supplied. WhatsApp uses the company contact number, +27 63 548 3486.
+The LinkedIn destination is explicitly a company search because an official Afrisun Energy page could not be verified. Replace it with the confirmed page when supplied. WhatsApp uses the company contact number, +27 63 328 9460.
 
 ## Project photographs added 18 November 2026
 
