@@ -1274,11 +1274,13 @@ section[id] {
 .partnership-cta > .container {
   position: relative;
 }
+.partnership-cta h1,
 .partnership-cta h2 {
   color: white;
   font-size: clamp(38px, 4.6vw, 66px);
   line-height: 1.14;
 }
+.partnership-cta h1 em,
 .partnership-cta h2 em {
   color: var(--gold);
 }
@@ -2787,6 +2789,7 @@ footer {
   .partnership-cta {
     padding: 60px 0;
   }
+  .partnership-cta h1,
   .partnership-cta h2 {
     font-size: 41px;
   }

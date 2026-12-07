@@ -10,6 +10,9 @@ import {
   Truck,
   Store,
   Globe,
+  GraduationCap,
+  HeartPulse,
+  Sprout,
 } from "lucide-react";
 import {
   PageHero,
@@ -131,6 +134,65 @@ export function About() {
                 </Reveal>
               );
             })}
+          </div>
+        </div>
+      </section>
+      <section className="alignment section">
+        <div className="container alignment-grid">
+          <div>
+            <Eyebrow>Part of a bigger picture</Eyebrow>
+            <h2>
+              A shared vision for
+              <br />
+              <em>an energised Africa.</em>
+            </h2>
+            <p>
+              Our purpose supports global ambitions for affordable, reliable and
+              sustainable energy access.
+            </p>
+          </div>
+          <div className="alignment-items">
+            <a
+              href="https://sdgs.un.org/goals/goal7"
+              target="_blank"
+              rel="noreferrer"
+              className="alignment-item"
+            >
+              <span className="sdg-number">
+                07
+                <Sun size={25} />
+              </span>
+              <div>
+                <h3>Affordable & clean energy</h3>
+                <p>
+                  Aligned with the ambition of UN Sustainable Development Goal
+                  7.
+                </p>
+              </div>
+              <ArrowUpRight />
+            </a>
+            <a
+              href="https://www.worldbank.org/ext/en/energizingafrica/faq"
+              target="_blank"
+              rel="noreferrer"
+              className="alignment-item"
+            >
+              <span className="mission-number">
+                300<span>MISSION</span>
+              </span>
+              <div>
+                <h3>A continent of possibility</h3>
+                <p>
+                  Mission 300 aims to connect 300 million Africans to
+                  electricity by 2030.
+                </p>
+              </div>
+              <ArrowUpRight />
+            </a>
+            <small>
+              Alignment of purpose does not imply official partnership,
+              affiliation or institutional endorsement.
+            </small>
           </div>
         </div>
       </section>
@@ -284,48 +346,51 @@ export function Sustainability() {
           </div>
         </div>
       </section>
-      <section className="section off-white">
-        <div className="container">
-          <Eyebrow>What access can enable</Eyebrow>
-          <h2>
-            One connection.
-            <br />
-            <em>Many possibilities.</em>
-          </h2>
-          <div className="three-grid impact-topics">
-            {[
-              [
-                "Education",
-                "Lighting can extend study time, while electricity can support digital learning and connectivity.",
-              ],
-              [
-                "Healthcare",
-                "Appropriately specified systems can support lighting, communications and essential care.",
-              ],
-              [
-                "Economic opportunity",
-                "Reliable energy can enable productive work, small enterprises and new income opportunities.",
-              ],
-              [
-                "Community resilience",
-                "Distributed renewable energy can widen the options available to underserved communities.",
-              ],
-              [
-                "Household livelihoods",
-                "Power can support everyday tasks, access to information and productive activities.",
-              ],
-              [
-                "Community safety",
-                "Well-designed lighting can support the use of shared spaces after dark.",
-              ],
-            ].map(([title, text]) => (
-              <Reveal key={title}>
-                <Sun size={25} />
-                <h3>{title}</h3>
-                <p>{text}</p>
-              </Reveal>
-            ))}
+      <section className="impact-section">
+        <div className="impact-photo">
+          <img
+            src="/images/projects/classroom-lighting.webp"
+            alt="Students studying in an electrically lit classroom"
+            loading="lazy"
+          />
+          <div>
+            <Eyebrow light>Energy is just the beginning</Eyebrow>
+            <h2>
+              Power changes
+              <br />
+              <em>what’s possible.</em>
+            </h2>
           </div>
+        </div>
+        <div className="impact-copy">
+          <Reveal>
+            <Eyebrow>Beyond the connection</Eyebrow>
+            <h2>
+              More than energy.
+              <br />
+              <em>Opportunity.</em>
+            </h2>
+            <p>
+              When a household, school, clinic or small business gains access to
+              clean power, the benefits reach far beyond a light switching on.
+            </p>
+            <div className="impact-list">
+              {[
+                [GraduationCap, "Longer hours for learning"],
+                [HeartPulse, "Stronger healthcare services"],
+                [Store, "More productive small businesses"],
+                [Sprout, "More resilient communities"],
+              ].map(([Icon, text]) => {
+                const I = Icon as typeof Sun;
+                return (
+                  <div key={String(text)}>
+                    <I size={22} strokeWidth={1.5} />
+                    <span>{String(text)}</span>
+                  </div>
+                );
+              })}
+            </div>
+          </Reveal>
         </div>
       </section>
       <section className="section">
@@ -413,13 +478,9 @@ export function Partners() {
   return (
     <>
       <SEO title="Partnerships" />
-      <PageHero
-        label="Grow through connection"
-        title="A brighter future is a shared endeavour."
-        text="Bring your expertise. Share our ambition. Let’s explore what we can make possible together."
-      />
+      <PartnershipCTA opening />
       <section className="section">
-        <div className="container partner-grid">
+        <div className="container partner-grid" id="partner-types">
           {partners.map((p) => (
             <Reveal className="partner-item" key={p.title}>
               <p.icon size={34} strokeWidth={1.4} />

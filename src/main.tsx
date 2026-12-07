@@ -20,7 +20,6 @@ import { SEO } from "./seo";
 import "./styles.css";
 import "./enhancements.css";
 import "./brand-updates.css";
-import { Newsletter } from "./Newsletter";
 import { ScrollExperience } from "./ScrollExperience";
 const Home = lazy(() => import("./pages/Home"));
 const About = lazy(() =>
@@ -61,7 +60,6 @@ function Layout() {
       <main id="main" key={pathname}>
         <Outlet />
       </main>
-      <Newsletter />
       <Footer />
       <ScrollTools />
       <ScrollExperience />
