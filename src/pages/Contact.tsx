@@ -12,6 +12,7 @@ import {
 import { PageHero, Eyebrow } from "../components";
 import { SEO } from "../seo";
 import { EnquiryForm } from "../forms";
+import { Newsletter } from "../Newsletter";
 import { company } from "../../shared/content";
 export default function Contact() {
   const [copied, setCopied] = useState(false);
@@ -156,6 +157,7 @@ export default function Contact() {
           geocoded; use the full address for directions.
         </p>
       </section>
+      <Newsletter />
     </>
   );
 }

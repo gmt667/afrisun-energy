@@ -371,23 +371,35 @@ export function PageHero({
     </section>
   );
 }
-export function PartnershipCTA() {
+export function PartnershipCTA({ opening = false }: { opening?: boolean }) {
   return (
-    <section className="partnership-cta">
+    <section
+      className={`partnership-cta ${opening ? "partnership-opening" : ""}`}
+    >
       <div className="container">
         <Reveal>
           <Eyebrow light>A shared ambition</Eyebrow>
-          <h2>
-            Let’s power Africa’s
-            <br />
-            <em>future. Together.</em>
-          </h2>
+          {opening ? (
+            <h1>
+              Let&apos;s power Africa&apos;s
+              <br />
+              <em>future. Together.</em>
+            </h1>
+          ) : (
+            <h2>
+              Let&apos;s power Africa&apos;s
+              <br />
+              <em>future. Together.</em>
+            </h2>
+          )}
           <p>
             Whether you are a manufacturer, distributor, retailer or development
             partner, we would like to hear from you.
           </p>
           <div className="actions">
-            <Button to="/partners">Become a Partner</Button>
+            <Button to={opening ? "#partner-types" : "/partners"}>
+              {opening ? "Explore Partnerships" : "Become a Partner"}
+            </Button>
             <Button to="/contact" outline>
               Contact Afrisun
             </Button>

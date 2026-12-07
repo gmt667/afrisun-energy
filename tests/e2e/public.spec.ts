@@ -38,6 +38,43 @@ test("static routes render without runtime errors or API requests", async ({
   expect(apiRequests).toEqual([]);
 });
 
+test("client feedback sections appear on their requested pages", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await expect(page.locator(".premium-footprint")).toHaveCount(1);
+  await expect(page.locator(".partner-network")).toHaveCount(1);
+  for (const selector of [
+    ".impact-section",
+    ".project-gallery",
+    ".impact-dashboard",
+    ".success-stories",
+    ".video-stories",
+    ".faq-section",
+  ]) {
+    await expect(page.locator(selector)).toHaveCount(0);
+  }
+  await expect(page.locator(".newsletter-section")).toHaveCount(1);
+
+  await page.goto("/about");
+  await expect(page.getByText("Part of a bigger picture")).toBeVisible();
+
+  await page.goto("/sustainability");
+  await expect(page.locator(".impact-section")).toHaveCount(1);
+  await expect(page.locator(".project-gallery")).toHaveCount(1);
+  await expect(page.locator(".impact-dashboard")).toHaveCount(1);
+  await expect(page.locator(".impact-topics")).toHaveCount(0);
+
+  await page.goto("/partners");
+  await expect(page.locator(".partnership-opening h1")).toBeVisible();
+  await expect(page.locator(".faq-section")).toHaveCount(1);
+  await expect(page.locator(".success-stories")).toHaveCount(1);
+  await expect(page.locator(".newsletter-section")).toHaveCount(0);
+
+  await page.goto("/contact");
+  await expect(page.locator(".newsletter-section")).toHaveCount(1);
+});
+
 test("catalogue categories and local search work without a service", async ({
   page,
 }) => {
@@ -60,15 +97,15 @@ test("contact and newsletter forms prepare email drafts", async ({ page }) => {
   await expect(
     page.getByRole("button", { name: "Prepare Email" }).first(),
   ).toBeEnabled();
-  await expect(
-    page.locator('.contact-detail a[href^="mailto:"]'),
-  ).toHaveCount(1);
+  await expect(page.locator('.contact-detail a[href^="mailto:"]')).toHaveCount(
+    1,
+  );
   await expect(
     page.locator('.contact-detail a[href^="mailto:"]'),
   ).toHaveAttribute("href", "mailto:admin@afrisunenergy.co.za");
-  await expect(
-    page.locator(".footer-contact a[href^='mailto:']"),
-  ).toHaveCount(1);
+  await expect(page.locator(".footer-contact a[href^='mailto:']")).toHaveCount(
+    1,
+  );
   await expect(
     page.locator(".footer-contact a[href^='mailto:']"),
   ).toHaveAttribute("href", "mailto:admin@afrisunenergy.co.za");

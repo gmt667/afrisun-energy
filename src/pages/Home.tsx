@@ -1,9 +1,6 @@
-import { Footprint, CaseStudies } from "../ImpactContent";
-import { ProjectGallery } from "../ProjectGallery";
-import { ImpactDashboard } from "../ImpactDashboard";
+import { Footprint } from "../ImpactContent";
 import { PartnerTicker } from "../PartnerTicker";
-import { VideoStories } from "../VideoStories";
-import { FrequentlyAskedQuestions } from "../FrequentlyAskedQuestions";
+import { Newsletter } from "../Newsletter";
 import { Link } from "react-router-dom";
 import {
   ArrowUpRight,
@@ -18,9 +15,6 @@ import {
   Sun,
   Battery,
   Zap,
-  GraduationCap,
-  HeartPulse,
-  Sprout,
 } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import {
@@ -327,123 +321,10 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="impact-section">
-        <div className="impact-photo">
-          <img
-            src="/images/projects/classroom-lighting.webp"
-            alt="Students studying in an electrically lit classroom"
-            loading="lazy"
-          />
-          <div>
-            <Eyebrow light>Energy is just the beginning</Eyebrow>
-            <h2>
-              Power changes
-              <br />
-              <em>what’s possible.</em>
-            </h2>
-          </div>
-        </div>
-        <div className="impact-copy">
-          <Reveal>
-            <Eyebrow>Beyond the connection</Eyebrow>
-            <h2>
-              More than energy.
-              <br />
-              <em>Opportunity.</em>
-            </h2>
-            <p>
-              When a household, school, clinic or small business gains access to
-              clean power, the benefits reach far beyond a light switching on.
-            </p>
-            <div className="impact-list">
-              {[
-                [GraduationCap, "Longer hours for learning"],
-                [HeartPulse, "Stronger healthcare services"],
-                [Store, "More productive small businesses"],
-                [Sprout, "More resilient communities"],
-              ].map(([Icon, text]) => {
-                const I = Icon as typeof Sun;
-                return (
-                  <div key={String(text)}>
-                    <I size={22} strokeWidth={1.5} />
-                    <span>{String(text)}</span>
-                  </div>
-                );
-              })}
-            </div>
-            <Link className="text-link" to="/sustainability">
-              Our sustainability focus <ArrowUpRight size={17} />
-            </Link>
-          </Reveal>
-        </div>
-      </section>
-      <section className="alignment section">
-        <div className="container alignment-grid">
-          <div>
-            <Eyebrow>Part of a bigger picture</Eyebrow>
-            <h2>
-              A shared vision for
-              <br />
-              <em>an energised Africa.</em>
-            </h2>
-            <p>
-              Our purpose supports global ambitions for affordable, reliable and
-              sustainable energy access.
-            </p>
-          </div>
-          <div className="alignment-items">
-            <a
-              href="https://sdgs.un.org/goals/goal7"
-              target="_blank"
-              rel="noreferrer"
-              className="alignment-item"
-            >
-              <span className="sdg-number">
-                07
-                <Sun size={25} />
-              </span>
-              <div>
-                <h3>Affordable & clean energy</h3>
-                <p>
-                  Aligned with the ambition of UN Sustainable Development Goal
-                  7.
-                </p>
-              </div>
-              <ArrowUpRight />
-            </a>
-            <a
-              href="https://www.worldbank.org/ext/en/energizingafrica/faq"
-              target="_blank"
-              rel="noreferrer"
-              className="alignment-item"
-            >
-              <span className="mission-number">
-                300<span>MISSION</span>
-              </span>
-              <div>
-                <h3>A continent of possibility</h3>
-                <p>
-                  Mission 300 aims to connect 300 million Africans to
-                  electricity by 2030.
-                </p>
-              </div>
-              <ArrowUpRight />
-            </a>
-            <small>
-              Alignment of purpose does not imply official partnership,
-              affiliation or institutional endorsement.
-            </small>
-          </div>
-        </div>
-      </section>
-      <ProjectGallery />
-      <ImpactDashboard />
       <Footprint />
       <PartnerTicker />
-      <CaseStudies />
-      <VideoStories />
-      <FrequentlyAskedQuestions />
       <LatestInsights />
+      <Newsletter />
       <PartnershipCTA />
     </>
   );
