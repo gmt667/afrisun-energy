@@ -181,7 +181,7 @@
 }
 .africa-layout {
   display: grid;
-  grid-template-columns: 1.3fr 1fr;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
   gap: 0;
   border: 1px solid var(--line);
   background: #fff;
@@ -207,6 +207,7 @@
 }
 .africa-map {
   width: 100%;
+  max-width: 100%;
   height: auto;
   display: block;
   max-height: 590px;
@@ -1079,7 +1080,7 @@
     font-size: 47px;
   }
   .africa-layout {
-    grid-template-columns: 1.1fr 1fr;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   }
   .africa-panel {
     padding: 25px;
@@ -1163,7 +1164,7 @@
     font-size: 9px;
   }
   .africa-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .africa-visual {
     padding: 20px 14px;
